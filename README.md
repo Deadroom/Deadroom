@@ -8,13 +8,13 @@ I started out writing C for payment terminals at Stone. Over the past decade, I�
 
 ### Selected work
 
-**[Showing the first five clinician profiles in 1–2 seconds](https://inx.dev/en/#impact) · Telavita**  
+**[Showing the first five clinician profiles in 1–2 seconds](https://inx.dev/en/#clinician-ranking) · Telavita**  
 Patients waited 30–50 seconds while we sorted hundreds of profiles by availability. I moved that work to the moment a schedule changed. The first five profiles then appeared in 1–2 seconds.
 
-**[From video calls to transcription](https://inx.dev/en/#video-calls) · Telavita**  
+**[From video calls to transcription](https://inx.dev/en/#video-savings) · Telavita**  
 I led the move to an in-house video platform without interrupting appointments. The savings paid for the GPU processing behind the Portuguese transcription system I built.
 
-**[Recovering payment terminals](https://inx.dev/en/#zoop-recovery) · Zoop**  
+**[Recovering payment terminals](https://inx.dev/en/#terminal-recovery) · Zoop**  
 I wrote a tool in C for Windows and Linux that let support teams restore payment terminals in minutes by installing missing software components, such as fonts and drivers. Factory returns took three weeks on average.
 
 ---
