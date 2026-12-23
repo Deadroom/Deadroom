@@ -15,7 +15,7 @@ Patients waited 30–50 seconds while we sorted hundreds of profiles by availabi
 I led the move to an in-house video platform without interrupting appointments. The savings paid for the GPU processing behind the Portuguese transcription system I built.
 
 **[Recovering payment terminals](https://inx.dev/en/#zoop-recovery) · Zoop**  
-I built a tool for Windows and Linux that let support teams restore payment terminals in minutes by installing missing software components, such as fonts and drivers. Factory returns took three weeks on average.
+I wrote a tool in C for Windows and Linux that let support teams restore payment terminals in minutes by installing missing software components, such as fonts and drivers. Factory returns took three weeks on average.
 
 ---
 
